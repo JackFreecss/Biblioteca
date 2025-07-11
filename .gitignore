@@ -1,0 +1,16 @@
+# Archivos de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build
+bin/
+obj/
+*.log
+
+# Otros
+*.db
+*.DS_Store
+*.resx
