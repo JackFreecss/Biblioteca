@@ -24,13 +24,14 @@ Partial Class frmLogin
     Private Sub InitializeComponent()
         SuspendLayout()
         ' 
-        ' Form1
+        ' frmLogin
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
-        Name = "Form1"
+        Name = "frmLogin"
         Text = "Form1"
+        WindowState = FormWindowState.Maximized
         ResumeLayout(False)
     End Sub
 
