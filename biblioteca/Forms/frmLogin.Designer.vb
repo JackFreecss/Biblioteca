@@ -23,16 +23,28 @@ Partial Class frmLogin
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         container = New Panel()
+        Label1 = New Label()
+        container.SuspendLayout()
         SuspendLayout()
         ' 
         ' container
         ' 
         container.AutoSize = True
         container.BackColor = SystemColors.ActiveCaption
+        container.Controls.Add(Label1)
         container.Location = New Point(284, 1)
         container.Name = "container"
         container.Size = New Size(448, 500)
         container.TabIndex = 0
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.Location = New Point(122, 73)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(41, 15)
+        Label1.TabIndex = 0
+        Label1.Text = "Label1"
         ' 
         ' frmLogin
         ' 
@@ -43,10 +55,13 @@ Partial Class frmLogin
         Name = "frmLogin"
         Text = "Form1"
         WindowState = FormWindowState.Maximized
+        container.ResumeLayout(False)
+        container.PerformLayout()
         ResumeLayout(False)
         PerformLayout()
     End Sub
 
     Friend WithEvents container As Panel
+    Friend WithEvents Label1 As Label
 
 End Class
