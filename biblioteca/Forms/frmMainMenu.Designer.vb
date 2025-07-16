@@ -22,16 +22,28 @@ Partial Class frmMainMenu
     'No lo modifique con el editor de código.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        pnlMenuLateral = New Panel()
         SuspendLayout()
+        ' 
+        ' pnlMenuLateral
+        ' 
+        pnlMenuLateral.BackColor = Color.White
+        pnlMenuLateral.Location = New Point(0, 0)
+        pnlMenuLateral.Name = "pnlMenuLateral"
+        pnlMenuLateral.Size = New Size(200, 450)
+        pnlMenuLateral.TabIndex = 0
         ' 
         ' frmMainMenu
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(pnlMenuLateral)
         Name = "frmMainMenu"
         Text = "frmMainMenu"
         WindowState = FormWindowState.Maximized
         ResumeLayout(False)
     End Sub
+
+    Friend WithEvents pnlMenuLateral As Panel
 End Class
