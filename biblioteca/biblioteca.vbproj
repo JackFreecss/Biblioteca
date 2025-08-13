@@ -15,6 +15,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="HIC.System.Windows.Forms.DataVisualization" Version="1.0.1" />
+    <PackageReference Include="PDFsharp" Version="6.2.1" />
     <PackageReference Include="System.Data.SQLite" Version="1.0.119" />
   </ItemGroup>
 
@@ -47,6 +49,7 @@
   <ItemGroup>
     <Folder Include="Assets\img\" />
     <Folder Include="Assets\reports\" />
+    <Folder Include="Forms\Controls\" />
   </ItemGroup>
 
   <ItemGroup>

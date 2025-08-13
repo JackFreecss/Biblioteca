@@ -80,8 +80,9 @@ Public Class frmLogin
         ' Debug
         'MessageBox.Show("Usuario: '" & usuario & "'" & vbCrLf & "Contraseña: '" & contrasenia & "'")
 
-        Dim trabajador = TrabajadorService.ValidarLogin(usuario, contrasenia)
+        Dim trabajador As Trabajador = TrabajadorService.ValidarLogin(usuario, contrasenia)
         If trabajador IsNot Nothing Then
+            seccion.trabajadoractual = trabajador
             MessageBox.Show("Bienvenido, " & trabajador.Nombre & "!", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information)
             Me.Hide()
             frmMainMenu.Show()

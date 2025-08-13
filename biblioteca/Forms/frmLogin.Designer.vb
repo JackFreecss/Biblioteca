@@ -56,7 +56,7 @@ Partial Class frmLogin
         ' 
         btnIngresar.Location = New Point(186, 259)
         btnIngresar.Name = "btnIngresar"
-        btnIngresar.Size = New Size(75, 23)
+        btnIngresar.Size = New Size(75, 36)
         btnIngresar.TabIndex = 6
         btnIngresar.Text = "Ingresar"
         btnIngresar.UseVisualStyleBackColor = True
